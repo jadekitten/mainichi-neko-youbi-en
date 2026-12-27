@@ -1,0 +1,6 @@
+FILE "Every Day Is Cat Day (English).bin" BINARY
+  TRACK 01 MODE2/2352
+    INDEX 01 00:00:00
+  TRACK 02 AUDIO
+    INDEX 00 13:42:68
+    INDEX 01 13:48:57

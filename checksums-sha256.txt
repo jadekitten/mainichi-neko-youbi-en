@@ -1,0 +1,3 @@
+6915213533ab94a86a294df309c5a64f478585295ea3ad69af4b6e91538c88f2 *EveryDayIsCatDay-EN-v1.0.xdelta
+9c27d0cea4588544968a417af326e11b742017ca628a037070dcb32b2960539e *Mainichi Nekoyoubi (Japan).bin
+f08e7bb9d0d89ba362a50aed4afff2d65c07ed3ae8d1fa006a69b1db17e374e7 *Every Day Is Cat Day (English).bin
